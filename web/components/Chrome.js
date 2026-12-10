@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import NavLinks from './NavLinks';
 import PageLink from './PageLink';
+import { BASE } from '@/lib/pages';
 
 // Side rail, top header and the full-screen menu.
 export default function Chrome({ bookButton = true }) {
@@ -32,7 +33,7 @@ export default function Chrome({ bookButton = true }) {
           <span className="logo-name">Surfing Ceylon</span>
           <span className="logo-sub">Surf Camp · Sri Lanka</span>
         </PageLink>
-        {bookButton && <a className="btn btn-red" href="/book" target="_blank" rel="noopener">Book now</a>}
+        {bookButton && <a className="btn btn-red" href={BASE + "/book"} target="_blank" rel="noopener">Book now</a>}
       </header>
       <nav className={'menu' + (open ? ' open' : '')} id="menu" aria-label="Menu">
         <button ref={close} className="menu-close" aria-label="Close menu" onClick={() => { setOpen(false); btn.current?.focus(); }}>Close ✕</button>

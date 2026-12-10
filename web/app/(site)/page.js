@@ -1,5 +1,6 @@
 import Rider from '@/components/Rider';
 import PageLink from '@/components/PageLink';
+import { BASE } from '@/lib/pages';
 import JsonLd from '@/components/JsonLd';
 import { pageMeta } from '@/lib/meta';
 import ld from '@/data/home.ld.json';
@@ -136,7 +137,7 @@ export default function HomePage() {
                 <li>Four coached surf sessions</li>
                 <li>Board and rash vest</li>
               </ul>
-              <a className="btn btn-black" href="/book?package=dip" target="_blank" rel="noopener">Book the dip</a>
+              <a className="btn btn-black" href={BASE + "/book?package=dip"} target="_blank" rel="noopener">Book the dip</a>
             </article>
             <article className="spec pack featured">
               <p className="script tag">most popular</p>
@@ -149,7 +150,7 @@ export default function HomePage() {
                 <li>Reef trip to Midigama</li>
                 <li>Airport pick-up from Colombo</li>
               </ul>
-              <a className="btn btn-red" href="/book?package=week" target="_blank" rel="noopener">Book the week</a>
+              <a className="btn btn-red" href={BASE + "/book?package=week"} target="_blank" rel="noopener">Book the week</a>
             </article>
             <article className="spec pack">
               <h3>Stay Salty</h3>
@@ -160,7 +161,7 @@ export default function HomePage() {
                 <li>Two reef trips and a whale-watching morning</li>
                 <li>Yoga three evenings a week</li>
               </ul>
-              <a className="btn btn-black" href="/book?package=salty" target="_blank" rel="noopener">Book two weeks</a>
+              <a className="btn btn-black" href={BASE + "/book?package=salty"} target="_blank" rel="noopener">Book two weeks</a>
             </article>
           </div>
         </section>

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "build:pages": "node scripts/build-pages.mjs"
   },
   "engines": {
     "node": ">=20.9"

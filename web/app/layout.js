@@ -1,11 +1,11 @@
 import './globals.css';
 import Defs from '@/components/Defs';
-import { SITE_URL } from '@/lib/pages';
+import { SITE_URL, BASE } from '@/lib/pages';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  icons: { icon: { url: '/favicon.svg', type: 'image/svg+xml' } },
-  manifest: '/site.webmanifest',
+  icons: { icon: { url: BASE + '/favicon.svg', type: 'image/svg+xml' } },
+  manifest: BASE + '/site.webmanifest',
   other: {
     'geo.region': 'LK-32',
     'geo.placename': 'Weligama, Southern Province, Sri Lanka',

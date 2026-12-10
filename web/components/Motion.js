@@ -62,7 +62,7 @@ export default function Motion() {
   useEffect(() => {
     const off = [];
     document.querySelectorAll('main .pack').forEach((card) => {
-      const link = card.querySelector('a.btn[href^="/book"]');
+      const link = card.querySelector('a.btn[href*="/book"]');
       if (!link) return;
       card.classList.add('bookable');
       const click = (e) => { if (!e.target.closest('a')) link.click(); };

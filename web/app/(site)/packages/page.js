@@ -1,5 +1,6 @@
 import PathBoard from '@/components/PathBoard';
 import PageLink from '@/components/PageLink';
+import { BASE } from '@/lib/pages';
 import JsonLd from '@/components/JsonLd';
 import { pageMeta } from '@/lib/meta';
 import ld from '@/data/packages.ld.json';
@@ -33,7 +34,7 @@ export default function PackagesPage() {
                 <li>One video review</li>
                 <li>Board and rash vest</li>
               </ul>
-              <a className="btn btn-black" href="/book?package=dip" target="_blank" rel="noopener">Book the dip</a>
+              <a className="btn btn-black" href={BASE + "/book?package=dip"} target="_blank" rel="noopener">Book the dip</a>
             </article>
             <article className="spec pack featured">
               <p className="script tag">most popular</p>
@@ -48,7 +49,7 @@ export default function PackagesPage() {
                 <li>Reef trip to Midigama</li>
                 <li>Airport pick-up from Colombo</li>
               </ul>
-              <a className="btn btn-red" href="/book?package=week" target="_blank" rel="noopener">Book the week</a>
+              <a className="btn btn-red" href={BASE + "/book?package=week"} target="_blank" rel="noopener">Book the week</a>
             </article>
             <article className="spec pack">
               <h3>Stay Salty</h3>
@@ -61,7 +62,7 @@ export default function PackagesPage() {
                 <li>A whale-watching morning</li>
                 <li>Yoga three evenings a week</li>
               </ul>
-              <a className="btn btn-black" href="/book?package=salty" target="_blank" rel="noopener">Book two weeks</a>
+              <a className="btn btn-black" href={BASE + "/book?package=salty"} target="_blank" rel="noopener">Book two weeks</a>
             </article>
           </div>
           <p className="fine">Prices are per person in US dollars, in a shared room. Private rooms and cabanas cost a little more: the booking page shows the exact figure for your dates.</p>
@@ -130,7 +131,7 @@ export default function PackagesPage() {
           <h2 className="mega red rough wide">Paddle out</h2>
           <p className="book-copy">Pick your dates and a bed online, or write to us with when you would like to come. We reply within a day.</p>
           <div className="book-actions">
-            <a className="btn btn-red" href="/book" target="_blank" rel="noopener">Book online</a>
+            <a className="btn btn-red" href={BASE + "/book"} target="_blank" rel="noopener">Book online</a>
             <PageLink className="btn btn-black" href="/contact">Get in touch</PageLink>
           </div>
         </section>
