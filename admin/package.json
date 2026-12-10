@@ -1,0 +1,20 @@
+{
+  "name": "surfing-ceylon-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Surfing Ceylon booking desk (admin), in React and Vite. Talks to the booking API in ../backend.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}

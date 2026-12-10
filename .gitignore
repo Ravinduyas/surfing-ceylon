@@ -1,2 +1,9 @@
-# design reference video, not part of the site
-*.mp4
+node_modules/
+.next/
+dist/
+out/
+*.db
+*.db-*
+.env
+.env*.local
+backend/data/

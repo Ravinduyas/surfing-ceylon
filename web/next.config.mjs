@@ -1,0 +1,25 @@
+// The booking API and the admin desk run in ../backend (default http://localhost:4000).
+// Next forwards /api and /admin there, so the site, the booking page and the admin share one address.
+const BACKEND = (process.env.BACKEND_URL || 'http://localhost:4000').replace(/\/+$/, '');
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+  poweredByHeader: false,
+  async rewrites() {
+    return [
+      { source: '/api/:path*', destination: `${BACKEND}/api/:path*` },
+      { source: '/admin', destination: `${BACKEND}/admin/` },
+      { source: '/admin/:path*', destination: `${BACKEND}/admin/:path*` }
+    ];
+  },
+  // old addresses from the static site keep working
+  async redirects() {
+    return [
+      { source: '/index.html', destination: '/', permanent: true },
+      ...['camp', 'spots', 'packages', 'contact', 'book'].map((n) => ({ source: `/${n}.html`, destination: `/${n}`, permanent: true }))
+    ];
+  }
+};
+
+export default nextConfig;

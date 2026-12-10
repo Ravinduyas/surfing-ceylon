@@ -1,0 +1,19 @@
+{
+  "name": "Surfing Ceylon — Surf Camp in Weligama, Sri Lanka",
+  "short_name": "Surfing Ceylon",
+  "description": "Small surf camp two minutes from Weligama Bay on the south coast of Sri Lanka. Warm 28°C water, daily 3:1 coaching, video review, surfboard quiver, and Sri Lankan meals.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1ede2",
+  "theme_color": "#b3122b",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
