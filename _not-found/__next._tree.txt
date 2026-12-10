@@ -1,0 +1,5 @@
+:HL["/surfing-ceylon/_next/static/chunks/13x_8jts_1mhq.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@125,800&family=Barlow+Semi+Condensed:wght@400;500;600&family=Reenie+Beanie&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"rZraFGpDLkYloDRfhR_Cr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

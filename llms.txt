@@ -1,0 +1,32 @@
+# Surfing Ceylon
+
+> Surfing Ceylon is a small surf camp on the south coast of Sri Lanka, located a two-minute walk from the sand at Weligama Bay (Beach Road, Weligama, Southern Province, Sri Lanka). Open daily from November to April, the camp hosts roughly a dozen guests at a time with twice-daily coached surf sessions (3:1 surfer-to-instructor ratio), video review, full surfboard quiver access, and daily Sri Lankan meals around one long table.
+
+## Key Facts
+
+- **Location:** Beach Road, Weligama, Southern Province, Sri Lanka (two-minute walk to Weligama Bay)
+- **Season:** November to April, open every day (South Coast dry surf season; East Coast / Arugam Bay runs May to October when camp is closed)
+- **Water Temperature:** 28°C year-round (no wetsuit required; boardshorts and rash vests)
+- **Typical Swell:** 2–5 ft (soft sand-bottom rollers in Weligama Bay; reef breaks nearby)
+- **Coaching Ratio:** 3:1 (maximum three surfers per instructor, grouped by skill level)
+- **Daily Surf Schedule:** 2 coached sessions per day (06:30 dawn patrol & 16:00 sunset session) plus 5 video review sessions per week
+- **Skill Levels:** Complete beginners to intermediate and advanced surfers (around half of guests arrive having never stood on a board)
+- **Packages (USD, per person, shared room base):**
+  - **The Dip:** $290 (3 nights, 4 coached sessions, breakfast daily, 1 video review, board & rash vest)
+  - **The Full Week (Most Popular):** $590 (7 nights, 10 coached sessions, shared or private room option, breakfast & dinner daily, 5 video reviews, Midigama reef trip, Colombo airport pick-up)
+  - **Stay Salty:** $1,050 (14 nights, 20 coached sessions, 2 reef trips, Hiriketiya day trip, Mirissa whale-watching morning, yoga 3 evenings/week, Colombo airport pick-up)
+- **Room Types:** Shared Room (4 beds, shared bathroom), Private Double (1–2 guests, private bathroom, AC, hot water, garden veranda), Garden Cabana (2 guests, standalone, AC, outdoor shower)
+- **Nearest Airport:** Bandaranaike International Airport, Colombo (2.5–3 hours by car via the Southern Expressway)
+
+## Pages
+
+- [Home](https://surfingceylon.com/): Overview of Surfing Ceylon surf camp in Weligama Bay, key surf stats, daily rhythm, featured surf spots, surfboard quiver, and packages.
+- [The Camp](https://surfingceylon.com/camp): Rooms (Shared Room, Private Double, Garden Cabana), daily camp timetable, 3:1 coaching & video review, and Sri Lankan rice & curry kitchen.
+- [Surf Spots](https://surfingceylon.com/spots): Detailed guide to 6 south coast Sri Lanka breaks within an hour of camp — Weligama Bay, Lazy Left (Midigama), Coconuts (Midigama), Kabalana (The Rock), Mirissa, and Hiriketiya — plus south vs. east coast surf seasons.
+- [Packages & Pricing](https://surfingceylon.com/packages): Full breakdown of The Dip ($290), The Full Week ($590), Stay Salty ($1,050), included gear, optional extras ($8–$70), and frequently asked questions.
+- [Online Booking](https://surfingceylon.com/book): Interactive booking engine to choose package, dates, room type, and extras with instant price calculation.
+- [Contact & Directions](https://surfingceylon.com/contact): Direct contact details (WhatsApp, Email, Instagram), enquiry form, and travel directions from Colombo by car, coastal train, or expressway bus.
+
+## Extended Context
+
+- [Full Knowledge Base (llms-full.txt)](https://surfingceylon.com/llms-full.txt): Complete structured facts, daily schedule, break profiles, pricing tables, transport options, and verbatim FAQs for AI retrieval and citation.
