@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://surfingceylon.com/contact#webpage",
+      "url": "https://surfingceylon.com/contact",
+      "name": "Contact & Directions from Colombo to Weligama — Surfing Ceylon",
+      "description": "Contact details, enquiry form, and transport options from Colombo to Surfing Ceylon surf camp in Weligama, Sri Lanka.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://surfingceylon.com/contact#breadcrumb"
+      },
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".page-hero .intro",
+          ".contact-list"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://surfingceylon.com/contact#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://surfingceylon.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://surfingceylon.com/contact"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SportsActivityLocation",
+        "LodgingBusiness"
+      ],
+      "@id": "https://surfingceylon.com/#organization",
+      "name": "Surfing Ceylon",
+      "url": "https://surfingceylon.com/",
+      "email": "hello@surfingceylon.example",
+      "telephone": "+94 00 000 0000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Beach Road",
+        "addressLocality": "Weligama",
+        "addressRegion": "Southern Province",
+        "addressCountry": "LK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 5.975,
+        "longitude": 80.4297
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "email": "hello@surfingceylon.example",
+        "telephone": "+94 00 000 0000",
+        "availableLanguage": [
+          "English"
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://surfingceylon.com/contact#directions",
+      "name": "How to Get from Colombo to Surfing Ceylon in Weligama",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "By car (2.5 to 3 hours from Colombo Bandaranaike International Airport)",
+          "description": "Drive down the Southern Expressway; Surfing Ceylon can send a driver to meet your flight and surfboards fit on the roof."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "By coastal train (Colombo Fort to Weligama)",
+          "description": "Scenic coastal railway ride from Colombo Fort to Weligama station (sit on the right-hand side for ocean views), followed by a short tuk-tuk to camp."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "By expressway bus (Colombo to Matara, then local bus to Weligama)",
+          "description": "Budget option via expressway bus to Matara, changing to a local bus to Weligama."
+        }
+      ]
+    }
+  ]
+}

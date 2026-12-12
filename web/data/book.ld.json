@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://surfingceylon.com/book#webpage",
+      "url": "https://surfingceylon.com/book",
+      "name": "Book Online — Surfing Ceylon Surf Camp, Weligama, Sri Lanka",
+      "description": "Online reservation engine for Surfing Ceylon surf camp packages, rooms, and extras in Weligama Bay, Sri Lanka.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://surfingceylon.com/book#breadcrumb"
+      },
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://surfingceylon.com/book",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "LodgingReservation",
+          "name": "Surfing Ceylon Surf Camp Booking"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://surfingceylon.com/book#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://surfingceylon.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Book",
+          "item": "https://surfingceylon.com/book"
+        }
+      ]
+    }
+  ]
+}

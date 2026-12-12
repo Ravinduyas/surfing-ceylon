@@ -1,0 +1,20 @@
+{
+  "name": "surfing-ceylon-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Surfing Ceylon website and booking page, in React and Next.js. The booking API and admin live in ../backend.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "build:pages": "node scripts/build-pages.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

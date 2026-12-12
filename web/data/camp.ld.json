@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://surfingceylon.com/camp#webpage",
+      "url": "https://surfingceylon.com/camp",
+      "name": "The Camp — Rooms, Coaching & Sri Lankan Food | Surfing Ceylon",
+      "description": "Rooms, daily surf schedule, 3:1 coaching, video review, and Sri Lankan kitchen at Surfing Ceylon surf camp in Weligama, Sri Lanka.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://surfingceylon.com/camp#breadcrumb"
+      },
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".page-hero .intro",
+          ".food .lead"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://surfingceylon.com/camp#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://surfingceylon.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Camp",
+          "item": "https://surfingceylon.com/camp"
+        }
+      ]
+    },
+    {
+      "@type": "LodgingBusiness",
+      "@id": "https://surfingceylon.com/#organization",
+      "name": "Surfing Ceylon",
+      "url": "https://surfingceylon.com/",
+      "image": "https://surfingceylon.com/og-image.png",
+      "description": "Small boutique surf camp two minutes from Weligama Bay hosting around a dozen guests with twice-daily surf sessions, 3:1 coaching, video analysis, and daily Sri Lankan rice and curry.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Beach Road",
+        "addressLocality": "Weligama",
+        "addressRegion": "Southern Province",
+        "addressCountry": "LK"
+      },
+      "containsPlace": [
+        {
+          "@type": "Accommodation",
+          "name": "Shared Room",
+          "description": "Four beds with shared bathroom, proper mattresses, mosquito nets, ceiling fan, sea breeze, and a personal locker for each guest.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "maxValue": 4,
+            "unitText": "guests"
+          },
+          "amenityFeature": [
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Mosquito nets",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Ceiling fan",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Individual locker",
+              "value": true
+            }
+          ]
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Private Double",
+          "description": "Private room for one or two guests with own bathroom, air conditioning, hot-water shower, and a small veranda facing the garden.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitText": "guests"
+          },
+          "amenityFeature": [
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Private bathroom",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Air conditioning",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Hot-water shower",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Garden veranda",
+              "value": true
+            }
+          ]
+        },
+        {
+          "@type": "Accommodation",
+          "name": "Garden Cabana",
+          "description": "Standalone cabana for two guests set apart from the main house, with air conditioning and an outdoor shower under the palms.",
+          "occupancy": {
+            "@type": "QuantitativeValue",
+            "minValue": 1,
+            "maxValue": 2,
+            "unitText": "guests"
+          },
+          "amenityFeature": [
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Outdoor shower",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Air conditioning",
+              "value": true
+            },
+            {
+              "@type": "LocationFeatureSpecification",
+              "name": "Standalone garden cabin",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coaching ratio",
+          "value": "3 surfers per instructor"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Video review sessions",
+          "value": "5 times per week"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Coached water sessions",
+          "value": "2 per day (06:30 dawn and 16:00 sunset)"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Sri Lankan meals",
+          "value": "String hoppers, egg hoppers, rice and curry, vegetarian and vegan options, fresh king coconuts"
+        }
+      ]
+    }
+  ]
+}

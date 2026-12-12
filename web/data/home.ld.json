@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://surfingceylon.com/#website",
+      "url": "https://surfingceylon.com/",
+      "name": "Surfing Ceylon",
+      "alternateName": "Surfing Ceylon Surf Camp",
+      "description": "Small surf camp in Weligama Bay, south coast Sri Lanka, offering twice-daily 3:1 surf coaching, video review, surfboard quiver hire, accommodation, and Sri Lankan meals from November to April.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://surfingceylon.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "SportsActivityLocation",
+        "LodgingBusiness"
+      ],
+      "@id": "https://surfingceylon.com/#organization",
+      "name": "Surfing Ceylon",
+      "url": "https://surfingceylon.com/",
+      "logo": "https://surfingceylon.com/favicon.svg",
+      "image": "https://surfingceylon.com/og-image.png",
+      "description": "Small surf camp two minutes on foot from Weligama Bay on Sri Lanka's south coast. Two coached surf sessions daily (3:1 ratio), video review, surfboard quiver included, and home-cooked Sri Lankan meals around one long table. Open November to April.",
+      "email": "hello@surfingceylon.example",
+      "telephone": "+94 00 000 0000",
+      "priceRange": "$$",
+      "currenciesAccepted": "USD",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Beach Road",
+        "addressLocality": "Weligama",
+        "addressRegion": "Southern Province",
+        "addressCountry": "LK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 5.975,
+        "longitude": 80.4297
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Weligama Bay, Sri Lanka"
+        },
+        {
+          "@type": "Place",
+          "name": "Midigama, Sri Lanka"
+        },
+        {
+          "@type": "Place",
+          "name": "Kabalana, Sri Lanka"
+        },
+        {
+          "@type": "Place",
+          "name": "Mirissa, Sri Lanka"
+        },
+        {
+          "@type": "Place",
+          "name": "Hiriketiya, Sri Lanka"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "06:00",
+        "closes": "21:00",
+        "validFrom": "2026-11-01",
+        "validThrough": "2027-04-30"
+      },
+      "sport": "Surfing",
+      "knowsAbout": [
+        "Beginner Surf Coaching in Weligama Bay",
+        "Sri Lanka South Coast Surf Breaks",
+        "Surf Video Analysis",
+        "Reef Break Surfing in Midigama and Mirissa",
+        "Surfboard Quiver Selection"
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Year-round water temperature",
+          "value": "28°C"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Surfer-to-instructor coaching ratio",
+          "value": "3:1"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Daily coached surf sessions",
+          "value": "2 per day"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Surfboard quiver included",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Video review and surf theory",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Sri Lankan meals at communal table",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi",
+          "value": true
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Surfing Ceylon Surf Camp Packages",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "The Dip (3 nights, 4 surf sessions)",
+            "price": "290",
+            "priceCurrency": "USD",
+            "url": "https://surfingceylon.com/book?package=dip",
+            "availability": "https://schema.org/InSeason"
+          },
+          {
+            "@type": "Offer",
+            "name": "The Full Week (7 nights, 10 surf sessions)",
+            "price": "590",
+            "priceCurrency": "USD",
+            "url": "https://surfingceylon.com/book?package=week",
+            "availability": "https://schema.org/InSeason"
+          },
+          {
+            "@type": "Offer",
+            "name": "Stay Salty (14 nights, 20 surf sessions)",
+            "price": "1050",
+            "priceCurrency": "USD",
+            "url": "https://surfingceylon.com/book?package=salty",
+            "availability": "https://schema.org/InSeason"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://surfingceylon.com/#webpage",
+      "url": "https://surfingceylon.com/",
+      "name": "Surfing Ceylon — Surf Camp in Weligama Bay, Sri Lanka",
+      "description": "Small surf camp two minutes from Weligama Bay on Sri Lanka's south coast. Warm 28°C water, daily 3:1 coaching, video review, surfboard quiver, and Sri Lankan meals.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#camp .col-l p",
+          "#saltwater .lead",
+          "#packages .pack"
+        ]
+      }
+    }
+  ]
+}

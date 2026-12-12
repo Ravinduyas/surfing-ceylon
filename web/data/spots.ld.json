@@ -1,0 +1,286 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://surfingceylon.com/spots#webpage",
+      "url": "https://surfingceylon.com/spots",
+      "name": "South Coast Sri Lanka Surf Spots — Weligama, Midigama, Mirissa & Hiriketiya | Surfing Ceylon",
+      "description": "Six south coast Sri Lanka surf breaks within an hour of Surfing Ceylon camp in Weligama, with skill levels, bottom types, wave characteristics, and surf season guide.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://surfingceylon.com/spots#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://surfingceylon.com/spots#spots-list"
+      },
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".page-hero .intro",
+          ".spot-row p"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://surfingceylon.com/spots#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://surfingceylon.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Surf Spots",
+          "item": "https://surfingceylon.com/spots"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://surfingceylon.com/spots#spots-list",
+      "name": "South Coast Sri Lanka Surf Breaks Near Weligama",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Weligama Bay",
+            "description": "Wide sandy bay with slow, crumbly swell, long whitewater for first pop-ups, and gentle green waves further out. Surfing Ceylon's home break.",
+            "touristType": "Beginner surfers",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Weligama",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "Beginner"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Sand"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "Beach break, lefts and rights"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "Two minutes on foot"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Lazy Left (Midigama)",
+            "description": "Midigama's mellow left-hander peeling slowly over a deep reef, ideal as a step up from Weligama Bay and a favourite with longboarders.",
+            "touristType": "Improver and intermediate surfers",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Midigama",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "Improver to intermediate"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Reef"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "Long, soft left"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "About ten minutes by tuk-tuk"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Coconuts (Midigama)",
+            "description": "A right-hander at the eastern end of Midigama reached by a path through the palms, with more push than Lazy Left.",
+            "touristType": "Intermediate surfers",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Midigama",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "Intermediate"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Reef"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "Right-hand reef break"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "About ten minutes by tuk-tuk"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Kabalana (The Rock)",
+            "description": "An A-frame peak breaking off a reef outcrop that picks up more swell than nearby breaks, often working when Weligama Bay is flat.",
+            "touristType": "Intermediate and advanced surfers",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kabalana",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "Intermediate to advanced"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Reef"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "A-frame, left and right"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "About twenty minutes by tuk-tuk"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Mirissa",
+            "description": "A faster, hollower right-hand reef point tucked under the western headland of Mirissa beach, best on a mid tide with local channel knowledge.",
+            "touristType": "Intermediate surfers",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Mirissa",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "Intermediate"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Reef"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "Right-hand reef point"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "About fifteen minutes by tuk-tuk"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "TouristAttraction",
+            "name": "Hiriketiya",
+            "description": "Jungle-ringed horseshoe bay further east with soft beach break waves in the center for beginners and a left point along the rocks.",
+            "touristType": "All surf levels",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Hiriketiya",
+              "addressRegion": "Southern Province",
+              "addressCountry": "LK"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Level",
+                "value": "All levels"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Bottom",
+                "value": "Sand and reef"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "Wave",
+                "value": "Beach break and left point"
+              },
+              {
+                "@type": "PropertyValue",
+                "name": "From camp",
+                "value": "About an hour by van"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

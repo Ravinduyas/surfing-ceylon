@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://surfingceylon.com/packages#webpage",
+      "url": "https://surfingceylon.com/packages",
+      "name": "Surf Camp Packages & Prices in Weligama, Sri Lanka — Surfing Ceylon",
+      "description": "Surf camp packages, optional extras, inclusions, and frequently asked questions for Surfing Ceylon in Weligama Bay, Sri Lanka.",
+      "isPartOf": {
+        "@id": "https://surfingceylon.com/#website"
+      },
+      "about": {
+        "@id": "https://surfingceylon.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://surfingceylon.com/packages#breadcrumb"
+      },
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".page-hero .intro",
+          ".faq summary",
+          ".faq p"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://surfingceylon.com/packages#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://surfingceylon.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Packages",
+          "item": "https://surfingceylon.com/packages"
+        }
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://surfingceylon.com/packages#catalog",
+      "name": "Surfing Ceylon Surf Camp Packages & Extras",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "The Dip",
+          "description": "3 nights and 4 coached surf sessions in Weligama Bay. Includes shared room, breakfast daily, 1 video review, surfboard and rash vest.",
+          "price": "290",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InSeason",
+          "url": "https://surfingceylon.com/book?package=dip",
+          "itemOffered": {
+            "@type": "TouristTrip",
+            "name": "The Dip — 3-Night Sri Lanka Surf Camp Package",
+            "description": "3 nights, 4 coached surf sessions (3:1 ratio), 1 video review, shared room, daily breakfast, surfboard quiver & rash vest.",
+            "touristType": [
+              "Beginners",
+              "Solo travelers",
+              "Intermediate surfers"
+            ],
+            "provider": {
+              "@id": "https://surfingceylon.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "The Full Week",
+          "description": "7 nights and 10 coached surf sessions (most popular). Includes shared or private room option, breakfast and dinner daily, video review 5 days a week, reef trip to Midigama, and airport pick-up from Colombo.",
+          "price": "590",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InSeason",
+          "url": "https://surfingceylon.com/book?package=week",
+          "itemOffered": {
+            "@type": "TouristTrip",
+            "name": "The Full Week — 7-Night Sri Lanka Surf Camp Package",
+            "description": "7 nights, 10 coached surf sessions (3:1 ratio), 5 video reviews, shared or private room, breakfast and dinner daily, Midigama reef trip, Colombo airport pick-up.",
+            "touristType": [
+              "Beginners",
+              "Solo travelers",
+              "Intermediate surfers"
+            ],
+            "provider": {
+              "@id": "https://surfingceylon.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Stay Salty",
+          "description": "14 nights and 20 coached surf sessions. Everything in The Full Week twice, plus two reef trips, day trip to Hiriketiya, a whale-watching morning from Mirissa, and yoga three evenings a week.",
+          "price": "1050",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InSeason",
+          "url": "https://surfingceylon.com/book?package=salty",
+          "itemOffered": {
+            "@type": "TouristTrip",
+            "name": "Stay Salty — 14-Night Sri Lanka Surf Camp Package",
+            "description": "14 nights, 20 coached surf sessions, video reviews, two reef trips, Hiriketiya day trip, Mirissa whale-watching morning, yoga 3 evenings a week, Colombo airport pick-up.",
+            "touristType": [
+              "Beginners",
+              "Solo travelers",
+              "Intermediate surfers"
+            ],
+            "provider": {
+              "@id": "https://surfingceylon.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Single surf lesson, 90 minutes",
+          "price": "25",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        },
+        {
+          "@type": "Offer",
+          "name": "Board hire, per day",
+          "price": "8",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        },
+        {
+          "@type": "Offer",
+          "name": "Private coaching session",
+          "price": "45",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        },
+        {
+          "@type": "Offer",
+          "name": "Yoga class",
+          "price": "8",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        },
+        {
+          "@type": "Offer",
+          "name": "Whale-watching morning from Mirissa",
+          "price": "40",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        },
+        {
+          "@type": "Offer",
+          "name": "Airport transfer, each way",
+          "price": "70",
+          "priceCurrency": "USD",
+          "url": "https://surfingceylon.com/book"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://surfingceylon.com/packages#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "I have never surfed. Is that a problem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. About half our guests arrive as complete beginners. Weligama Bay has a sand bottom and slow, forgiving waves, and your first sessions are in waist-deep water with a coach beside you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I pack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Swimwear, a hat, light clothes, reef-safe sunscreen and a long-sleeved top for the evenings. We supply boards, rash vests and everything else you need in the water. Leave the wetsuit at home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get to camp from the airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Colombo's Bandaranaike airport is roughly two and a half to three hours away by car on the Southern Expressway. An airport pick-up is included in the week and two-week packages, and we can arrange one for shorter stays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most visitors need an Electronic Travel Authorisation before they fly. Rules change, so check the official Sri Lankan immigration site for your passport well ahead of your trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I come on my own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and most people do. One long dinner table tends to sort out the rest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the waves are flat or too big?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is what the tuk-tuks are for. There are six breaks within an hour, facing different directions, and one of them is nearly always working at a size that suits you."
+          }
+        }
+      ]
+    }
+  ]
+}
