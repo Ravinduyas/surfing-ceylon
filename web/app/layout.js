@@ -26,12 +26,6 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="ard" href={BASE + '/.well-known/ard.json'} />
         <link rel="ai-catalog" href={BASE + '/.well-known/ai-catalog.json'} />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@125,800&family=Barlow+Semi+Condensed:wght@400;500;600&family=Reenie+Beanie&display=swap"
-        />
         <script dangerouslySetInnerHTML={{ __html: ENTER }} />
       </head>
       <body>

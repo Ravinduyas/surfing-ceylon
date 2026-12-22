@@ -29,7 +29,7 @@ export default function Chrome({ bookButton = true }) {
         <nav className="rail-nav" aria-label="Pages"><NavLinks /></nav>
       </aside>
       <header className="top">
-        <PageLink className="logo" href="/" aria-label="Surfing Ceylon, home">
+        <PageLink className="logo" href="/">
           <span className="logo-name">Surfing Ceylon</span>
           <span className="logo-sub">Surf Camp · Sri Lanka</span>
         </PageLink>

@@ -6,6 +6,15 @@ const BACKEND = (process.env.BACKEND_URL || 'http://localhost:4000').replace(/\/
 const PAGES = process.env.PAGES_EXPORT === '1';
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
+const SECURITY_HEADERS = [
+  { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Content-Security-Policy', value: "frame-ancestors 'self'; object-src 'none'; base-uri 'self'" }
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = PAGES
   ? {
@@ -13,11 +22,13 @@ const nextConfig = PAGES
       output: 'export',
       basePath: BASE,
       trailingSlash: true,
-      images: { unoptimized: true }
+      images: { unoptimized: true },
+      experimental: { inlineCss: true }
     }
   : {
       reactStrictMode: true,
       poweredByHeader: false,
+      experimental: { inlineCss: true },
       async rewrites() {
         return [
           { source: '/api/:path*', destination: `${BACKEND}/api/:path*` },
@@ -34,6 +45,10 @@ const nextConfig = PAGES
       },
       async headers() {
         return [
+          {
+            source: '/:path*',
+            headers: SECURITY_HEADERS
+          },
           {
             source: '/.well-known/:file(ard\\.json|ai-catalog\\.json)',
             headers: [
