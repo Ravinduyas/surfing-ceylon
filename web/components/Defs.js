@@ -39,9 +39,9 @@ export default function Defs() {
             <rect x="0" y="262" width="220" height="196" fill="#f4eedf" />
             <rect x="0" y="270" width="220" height="3" fill="#b3122b" />
             <rect x="0" y="447" width="220" height="3" fill="#b3122b" />
-            <text x="110" y="398" textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize="92" fill="#141210" textLength="152" lengthAdjust="spacingAndGlyphs" filter="url(#rough)">CEYLON</text>
-            <text x="110" y="300" textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize="21" letterSpacing="6" fill="#b3122b">SURFING</text>
-            <text x="110" y="436" textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize="13" textLength="150" lengthAdjust="spacing" fill="#b3122b">SURF CAMP · SRI LANKA</text>
+            <text x="110" y="398" textAnchor="middle" style={{ fontFamily: 'var(--font-anton), Impact, sans-serif' }} fontSize="92" fill="#141210" textLength="152" lengthAdjust="spacingAndGlyphs" filter="url(#rough)">CEYLON</text>
+            <text x="110" y="300" textAnchor="middle" style={{ fontFamily: 'var(--font-anton), Impact, sans-serif' }} fontSize="21" letterSpacing="6" fill="#b3122b">SURFING</text>
+            <text x="110" y="436" textAnchor="middle" style={{ fontFamily: 'var(--font-anton), Impact, sans-serif' }} fontSize="13" textLength="150" lengthAdjust="spacing" fill="#b3122b">SURF CAMP · SRI LANKA</text>
             <rect x="0" y="556" width="220" height="9" fill="#141210" />
             <rect x="0" y="572" width="220" height="4" fill="#141210" />
             <rect x="109" y="0" width="2" height="640" fill="#2a0a08" opacity=".45" />

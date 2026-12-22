@@ -1,47 +1,3 @@
-@font-face {
-  font-family: "Anton";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("./fonts/anton-400-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Archivo";
-  font-style: normal;
-  font-weight: 800;
-  font-stretch: 125%;
-  font-display: swap;
-  src: url("./fonts/archivo-800-125-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Barlow Semi Condensed";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("./fonts/barlow-semi-condensed-400-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Barlow Semi Condensed";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("./fonts/barlow-semi-condensed-500-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Barlow Semi Condensed";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("./fonts/barlow-semi-condensed-600-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Reenie Beanie";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("./fonts/reenie-beanie-400-latin.woff2") format("woff2");
-}
-
 :root {
   --paper: #f1ede2;
   --ink: #141210;
@@ -56,7 +12,7 @@ html { scroll-behavior: smooth; overflow-x: hidden; overflow-x: clip; }
 body {
   background: var(--paper);
   color: var(--ink);
-  font: 400 17px/1.45 "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  font: 400 17px/1.45 var(--font-barlow), "Arial Narrow", sans-serif;
   padding-left: var(--rail);
   overflow-x: hidden;   /* older browsers */
   overflow-x: clip;     /* nothing may widen the page: no sideways scroll, no zoomed-out phone view */
@@ -74,7 +30,7 @@ a { color: inherit; }
 
 /* ---------- type ---------- */
 .mega, .display, .btn, .logo-name, .menu a, .splat h3, .price, .stat strong, .lineup b {
-  font-family: Anton, Impact, "Arial Narrow Bold", sans-serif;
+  font-family: var(--font-anton), Impact, "Arial Narrow Bold", sans-serif;
   font-weight: 400; text-transform: uppercase;
 }
 .mega { font-size: clamp(64px, 15.5vw, 250px); line-height: .9; text-align: center; letter-spacing: -.01em; }
@@ -82,7 +38,7 @@ a { color: inherit; }
 .display { font-size: clamp(46px, 5.8vw, 96px); line-height: .95; }
 .red { color: var(--red); }
 .rough { filter: url(#rough); }
-.script { font: 400 clamp(26px, 2.4vw, 34px)/1 "Reenie Beanie", "Segoe Script", cursive; }
+.script { font: 400 clamp(26px, 2.4vw, 34px)/1 var(--font-reenie), "Segoe Script", cursive; }
 
 .btn {
   display: inline-block; padding: 13px 26px 12px;
@@ -119,7 +75,7 @@ a { color: inherit; }
 .top > * { pointer-events: auto; }
 .logo { text-decoration: none; color: var(--red); display: grid; text-align: center; }
 .logo-name { font-size: 26px; line-height: 1; letter-spacing: .1em; margin-right: -.1em; white-space: nowrap; }
-.logo-sub { font: 600 9px/1.6 "Barlow Semi Condensed", sans-serif; letter-spacing: .26em; text-transform: uppercase; color: var(--ink); }
+.logo-sub { font: 600 9px/1.6 var(--font-barlow), sans-serif; letter-spacing: .26em; text-transform: uppercase; color: var(--ink); }
 
 .menu {
   position: fixed; inset: 0 auto 0 0; width: min(420px, 100vw); z-index: 40;
@@ -131,7 +87,7 @@ a { color: inherit; }
 .menu.open { transform: none; visibility: visible; }
 .menu a { font-size: 46px; line-height: 1.12; text-decoration: none; }
 .menu a:hover { color: var(--red); }
-.menu-close { align-self: flex-start; background: none; border: 0; cursor: pointer; font: 600 14px "Barlow Semi Condensed", sans-serif; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 26px; padding: 8px 0; }
+.menu-close { align-self: flex-start; background: none; border: 0; cursor: pointer; font: 600 14px var(--font-barlow), sans-serif; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 26px; padding: 8px 0; }
 .menu .script { margin-top: auto; color: var(--red); }
 
 /* ---------- the board ---------- */
@@ -161,7 +117,7 @@ section { padding-inline: var(--pad); position: relative; }
 
 .spec { border: 2px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 3px; padding: 34px 38px; }
 .stat + .stat { margin-top: 26px; }
-.stat h3, .pack h3 { font: 800 15px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.stat h3, .pack h3 { font: 800 15px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .stat-sub { font-size: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 5px; }
 .stat-row { display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: center; padding-top: 10px; font-size: 14px; line-height: 1.35; }
 .stat strong { font-size: 50px; line-height: 1; letter-spacing: -.01em; }
@@ -176,7 +132,7 @@ section { padding-inline: var(--pad); position: relative; }
 .print figcaption { margin-top: 10px; transform: rotate(-2deg); transform-origin: left; }
 .prose { justify-self: end; max-width: 360px; font-size: 15px; }
 .prose .lead { font-weight: 600; font-size: 17px; line-height: 1.35; }
-.prose h3 { font: 800 13px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 8px; }
+.prose h3 { font: 800 13px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; margin: 26px 0 8px; }
 .day { list-style: none; padding: 0; margin-bottom: 18px; border-top: 2px solid var(--ink); }
 .day li { display: grid; grid-template-columns: 62px 1fr; padding: 5px 0; border-bottom: 1px solid rgba(20, 18, 16, .3); }
 .day b { font-weight: 600; }
@@ -209,7 +165,7 @@ section { padding-inline: var(--pad); position: relative; }
 .pack { display: flex; flex-direction: column; position: relative; }
 .pack h3 { font-size: 18px; }
 .price { font-size: 76px; line-height: 1; margin: 18px 0 14px; filter: url(#rough); }
-.price::before { content: "from"; display: block; font: 600 12px "Barlow Semi Condensed", sans-serif; letter-spacing: .12em; }
+.price::before { content: "from"; display: block; font: 600 12px var(--font-barlow), sans-serif; letter-spacing: .12em; }
 .pack ul { padding: 0; list-style: none; margin-bottom: 26px; }
 .pack li { padding: 7px 0; border-bottom: 1px solid rgba(20, 18, 16, .3); font-size: 15px; }
 .pack .btn { margin-top: auto; align-self: flex-start; }
@@ -263,7 +219,7 @@ section { padding-inline: var(--pad); position: relative; }
 .rail-nav { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: 16px; }
 .rail-nav a {
   writing-mode: vertical-rl; transform: rotate(180deg);
-  font: 400 13px/1 Anton, Impact, sans-serif; letter-spacing: .14em; text-transform: uppercase;
+  font: 400 13px/1 var(--font-anton), Impact, sans-serif; letter-spacing: .14em; text-transform: uppercase;
   text-decoration: none; padding: 2px 0;
 }
 .rail-nav a:hover { color: var(--red); }
@@ -315,27 +271,27 @@ section { padding-inline: var(--pad); position: relative; }
 /* surf spot list */
 .spot-list { list-style: none; padding: 0; border-bottom: 3px double var(--ink); }
 .spot-row { display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 330px); gap: 10px 40px; align-items: start; padding: 38px 0; border-top: 3px double var(--ink); }
-.spot-row .num { font: 400 76px/0.9 Anton, Impact, sans-serif; color: var(--red); }
+.spot-row .num { font: 400 76px/0.9 var(--font-anton), Impact, sans-serif; color: var(--red); }
 .spot-row .display { font-size: clamp(40px, 4.6vw, 72px); }
 .spot-row p { margin-top: 12px; max-width: 520px; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 0 18px; font-size: 15px; }
 .facts dt, .facts dd { padding: 7px 0; border-bottom: 1px solid rgba(20, 18, 16, .3); margin: 0; }
-.facts dt, .contact-list b, .enquiry label { font: 800 11px/1.7 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.facts dt, .contact-list b, .enquiry label { font: 800 11px/1.7 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 
 /* lists */
 .ticks, .price-list, .contact-list { list-style: none; padding: 0; margin-top: 22px; border-top: 2px solid var(--ink); }
 .ticks li, .price-list li, .contact-list li { padding: 9px 0; border-bottom: 1px solid rgba(20, 18, 16, .3); }
 .ticks li { padding-left: 28px; position: relative; }
-.ticks li::before { content: "~"; position: absolute; left: 2px; top: 3px; color: var(--red); font: 400 26px/1 Anton, sans-serif; }
+.ticks li::before { content: "~"; position: absolute; left: 2px; top: 3px; color: var(--red); font: 400 26px/1 var(--font-anton), sans-serif; }
 .price-list li { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; }
-.price-list b { font: 400 22px/1 Anton, Impact, sans-serif; }
+.price-list b { font: 400 22px/1 var(--font-anton), Impact, sans-serif; }
 .contact-list li { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: baseline; font-size: 18px; }
 .contact-list a:hover { color: var(--red); }
 
 /* faq */
 .faq { border-bottom: 2px solid var(--ink); }
 .faq:first-of-type { border-top: 2px solid var(--ink); margin-top: 5vh; }
-.faq summary { cursor: pointer; list-style: none; padding: 18px 40px 16px 0; position: relative; font: 400 clamp(20px, 2.1vw, 26px)/1.2 Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+.faq summary { cursor: pointer; list-style: none; padding: 18px 40px 16px 0; position: relative; font: 400 clamp(20px, 2.1vw, 26px)/1.2 var(--font-anton), Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 32px; color: var(--red); }
 .faq[open] summary::after { content: "–"; }
@@ -405,7 +361,7 @@ html.enter .path-board, html.leaving .path-board { --lag: 150vw; }
 /* page number, bottom right: rolls from the last page's number to this one */
 .pager {
   position: fixed; right: 22px; bottom: 16px; z-index: 20; pointer-events: none;
-  font: 800 22px/1 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .02em;
+  font: 800 22px/1 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .02em;
 }
 .pager-roll { display: inline-block; height: 1em; overflow: hidden; vertical-align: bottom; }
 .pager-roll i { display: block; font-style: normal; animation: roll-up .4s var(--snap) .08s both; }
@@ -455,11 +411,11 @@ html.enter .path-board, html.leaving .path-board { --lag: 150vw; }
 
 /* enquiry form */
 .enquiry { display: grid; gap: 16px; }
-.enquiry h3 { font: 800 16px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.enquiry h3 { font: 800 16px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .enquiry .stat-sub { margin-top: -12px; }
 .enquiry label { display: grid; gap: 5px; }
 .enquiry input, .enquiry select, .enquiry textarea {
-  font: 400 17px/1.3 "Barlow Semi Condensed", sans-serif; letter-spacing: 0; text-transform: none;
+  font: 400 17px/1.3 var(--font-barlow), sans-serif; letter-spacing: 0; text-transform: none;
   color: var(--ink); background: rgba(255, 255, 255, .45); border: 2px solid var(--ink); border-radius: 0; padding: 10px 12px; width: 100%;
 }
 .enquiry textarea { resize: vertical; }
@@ -488,7 +444,7 @@ html.enter .path-board, html.leaving .path-board { --lag: 150vw; }
 /* the booking page is the engine alone: no hero, footer or page number */
 body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="book"] .top .btn { display: none; }
 .engine { padding-top: 92px; min-height: 100vh; }
-.loading { padding: 40px 0; font: 400 30px/1 "Reenie Beanie", cursive; color: var(--red); }
+.loading { padding: 40px 0; font: 400 30px/1 var(--font-reenie), cursive; color: var(--red); }
 
 /* step strip: numbered like the surf-spot list */
 .steps { list-style: none; padding: 0; display: flex; flex-wrap: wrap; border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); margin-bottom: 5vh; }
@@ -496,8 +452,8 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 .steps li:first-child { border-left: 0; }
 .steps li button { all: unset; display: flex; align-items: baseline; gap: 10px; cursor: pointer; }
 .steps li button:hover span { color: var(--red); }
-.steps b { font: 400 34px/0.9 Anton, Impact, sans-serif; }
-.steps span { font: 800 11px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.steps b { font: 400 34px/0.9 var(--font-anton), Impact, sans-serif; }
+.steps span { font: 800 11px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .steps .done { color: var(--ink); }
 .steps .done b { color: var(--red); }
 .steps .now { color: var(--paper); background: var(--ink); }
@@ -517,7 +473,7 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 .choice:hover { transform: translate(-2px, -2px); }
 .choice input { position: absolute; opacity: 0; pointer-events: none; }
 .choice:has(input:focus-visible) { outline: 3px solid var(--red); outline-offset: 6px; }
-.choice h3 { font: 800 16px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.choice h3 { font: 800 16px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .choice .price { font-size: 52px; margin: 14px 0 2px; }
 .choice .price::before { content: none; }
 .choice .room-price { font-size: 40px; }
@@ -528,35 +484,35 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 .choice.chosen .stat-sub { border-color: var(--paper); }
 .choice.chosen li { border-color: rgba(241, 237, 226, .3); }
 .choice.chosen .price { color: #fff; filter: none; }
-.choice.chosen::after { content: "picked"; position: absolute; right: 18px; top: -16px; background: var(--red); color: #fff; padding: 4px 14px 2px; transform: rotate(4deg); font: 400 26px/1 "Reenie Beanie", cursive; }
+.choice.chosen::after { content: "picked"; position: absolute; right: 18px; top: -16px; background: var(--red); color: #fff; padding: 4px 14px 2px; transform: rotate(4deg); font: 400 26px/1 var(--font-reenie), cursive; }
 .choice.off { cursor: not-allowed; opacity: .5; }
 .choice.off:hover { transform: none; }
-.left { margin-top: auto; padding-top: 10px; font: 800 11px/1.4 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+.left { margin-top: auto; padding-top: 10px; font: 800 11px/1.4 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
 .choice.chosen .left { color: #ff8a8a; }
 .left.none { color: var(--ink); }
 
 /* guests and quantity steppers */
 .guests { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 16px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid rgba(20, 18, 16, .3); margin-bottom: 26px; }
-.field-label { font: 800 11px/1.7 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.field-label { font: 800 11px/1.7 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .guests-note { font-size: 14px; }
 .qty { display: inline-flex; align-items: center; border: 2px solid var(--ink); flex-shrink: 0; }
-.qty button { width: 40px; height: 40px; background: none; border: 0; font: 400 22px/1 Anton, Impact, sans-serif; color: var(--ink); cursor: pointer; }
+.qty button { width: 40px; height: 40px; background: none; border: 0; font: 400 22px/1 var(--font-anton), Impact, sans-serif; color: var(--ink); cursor: pointer; }
 .qty button:hover:not(:disabled) { background: var(--ink); color: var(--paper); }
 .qty button:disabled { opacity: .3; cursor: default; }
-.qty output { min-width: 42px; text-align: center; font: 400 24px/1 Anton, Impact, sans-serif; border-inline: 2px solid var(--ink); padding: 7px 0 6px; }
+.qty output { min-width: 42px; text-align: center; font: 400 24px/1 var(--font-anton), Impact, sans-serif; border-inline: 2px solid var(--ink); padding: 7px 0 6px; }
 .qty.some output { background: var(--red); color: #fff; }
 
 /* calendar */
 .cal { max-width: 560px; }
 .cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-.cal-head b { font: 400 30px/1 Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+.cal-head b { font: 400 30px/1 var(--font-anton), Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
 .cal-nav { width: 44px; height: 44px; border: 2px solid var(--ink); background: none; font-size: 20px; cursor: pointer; color: var(--ink); }
 .cal-nav:hover:not(:disabled) { background: var(--ink); color: var(--paper); }
 .cal-nav:disabled { opacity: .25; cursor: default; }
 .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; transition: opacity .2s; }
 .cal-grid.dim { opacity: .4; }
-.cal-dow { text-align: center; font: 800 10px/2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
-.cal-day { aspect-ratio: 1; border: 1px solid rgba(20, 18, 16, .3); background: none; font: 400 19px/1 Anton, Impact, sans-serif; color: var(--ink); cursor: pointer; position: relative; }
+.cal-dow { text-align: center; font: 800 10px/2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.cal-day { aspect-ratio: 1; border: 1px solid rgba(20, 18, 16, .3); background: none; font: 400 19px/1 var(--font-anton), Impact, sans-serif; color: var(--ink); cursor: pointer; position: relative; }
 .cal-day.d-ok:hover { border: 2px solid var(--ink); }
 .cal-day.d-full { color: rgba(20, 18, 16, .35); background: repeating-linear-gradient(135deg, transparent 0 5px, rgba(179, 18, 43, .16) 5px 7px); cursor: not-allowed; }
 .cal-day.d-closed, .cal-day.d-past { color: rgba(20, 18, 16, .25); border-color: transparent; cursor: default; }
@@ -588,7 +544,7 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 
 /* summary card */
 .summary { position: sticky; top: 90px; padding: 28px 28px 24px; background: var(--paper); }
-.summary h3 { font: 800 15px/1.2 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.summary h3 { font: 800 15px/1.2 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .summary .facts { margin-top: 12px; font-size: 15px; }
 .summary .price-list { margin-top: 18px; }
 .summary .price-list li { font-size: 15px; }
@@ -596,7 +552,7 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 .summary .price-list b { font-size: 19px; white-space: nowrap; }
 .sum-warn { color: var(--red); font-weight: 600; }
 .sum-total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 10px; }
-.sum-total span { font: 800 13px/1 Archivo, sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
+.sum-total span { font: 800 13px/1 var(--font-archivo), sans-serif; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; }
 .sum-total .price { font-size: 56px; margin: 0; }
 .sum-total .price::before { content: none; }
 .sum-note { font-size: 13px; margin-top: 8px; }
@@ -604,7 +560,7 @@ body[data-page="book"] .foot, body[data-page="book"] .pager, body[data-page="boo
 /* confirmation */
 .booked { text-align: center; padding-block: 4vh 6vh; }
 .booked .ticket { max-width: 440px; margin: 0 auto 5vh; text-align: left; }
-.ticket .ref { display: block; font: 400 56px/1.1 Anton, Impact, sans-serif; color: var(--red); letter-spacing: .04em; margin: 8px 0 14px; }
+.ticket .ref { display: block; font: 400 56px/1.1 var(--font-anton), Impact, sans-serif; color: var(--red); letter-spacing: .04em; margin: 8px 0 14px; }
 .left-actions { justify-content: flex-start; margin-top: 24px; }
 
 @media (max-width: 900px) {
