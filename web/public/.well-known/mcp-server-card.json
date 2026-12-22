@@ -1,0 +1,46 @@
+{
+  "name": "surfing-ceylon-webmcp",
+  "title": "Surfing Ceylon WebMCP & Public Booking Tools",
+  "version": "1.0.0",
+  "description": "Browser-native WebMCP tools and public JSON endpoints for Surfing Ceylon surf camp in Weligama Bay, Sri Lanka (Nov–Apr season).",
+  "websiteUrl": "https://surfingceylon.com/",
+  "documentationUrl": "https://surfingceylon.com/llms-full.txt",
+  "transport": {
+    "type": "webmcp",
+    "entryUrl": "https://surfingceylon.com/"
+  },
+  "tools": [
+    {
+      "name": "get_camp_overview",
+      "description": "Return Surfing Ceylon's core facts, location, Nov–Apr season, daily surf timetable, rooms, surfboard quiver, and contact details."
+    },
+    {
+      "name": "list_surf_packages",
+      "description": "List Surfing Ceylon's surf camp packages (The Dip, The Full Week, Stay Salty), room options, and optional extras with USD pricing."
+    },
+    {
+      "name": "list_surf_spots",
+      "description": "List the 6 south coast Sri Lanka surf breaks near Surfing Ceylon (Weligama Bay, Lazy Left, Coconuts, Kabalana, Mirissa, Hiriketiya), optionally filtered by surfer skill level."
+    },
+    {
+      "name": "check_room_availability",
+      "description": "Check live bed and room availability per night at Surfing Ceylon between two YYYY-MM-DD dates."
+    },
+    {
+      "name": "calculate_stay_quote",
+      "description": "Calculate an exact server-verified USD price quote for a Surfing Ceylon package, arrival date, guest count, room type, and optional extras."
+    },
+    {
+      "name": "open_booking_page",
+      "description": "Navigate to the Surfing Ceylon online booking engine, optionally pre-selecting a package."
+    },
+    {
+      "name": "send_camp_enquiry",
+      "description": "Declarative WebMCP form on /contact to prepare an email enquiry to Surfing Ceylon."
+    },
+    {
+      "name": "configure_surf_booking",
+      "description": "Declarative WebMCP form on /book to configure and submit a surf camp booking request."
+    }
+  ]
+}

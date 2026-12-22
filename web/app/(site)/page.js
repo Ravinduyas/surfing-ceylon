@@ -36,17 +36,17 @@ export default function HomePage() {
               <div className="stat">
                 <h3>Water</h3>
                 <p className="stat-sub">Year-round temperature</p>
-                <div className="stat-row"><strong>28<small>°C</small></strong><span>Boardshorts and rash vests. The wetsuit stays at home. <PageLink href="/camp">Read more</PageLink></span></div>
+                <div className="stat-row"><strong>28<small>°C</small></strong><span>Boardshorts and rash vests. The wetsuit stays at home. <PageLink href="/camp">Read more<span className="sr-only"> about the surf camp</span></PageLink></span></div>
               </div>
               <div className="stat">
                 <h3>Swell</h3>
                 <p className="stat-sub">Typical wave height, in feet</p>
-                <div className="stat-row"><strong>2–5<small>ft</small></strong><span>Soft rollers inside the bay, punchier reef a tuk-tuk away. <PageLink href="/spots">Read more</PageLink></span></div>
+                <div className="stat-row"><strong>2–5<small>ft</small></strong><span>Soft rollers inside the bay, punchier reef a tuk-tuk away. <PageLink href="/spots">Read more<span className="sr-only"> about south coast surf spots</span></PageLink></span></div>
               </div>
               <div className="stat">
                 <h3>Coaching</h3>
                 <p className="stat-sub">Surfers per instructor</p>
-                <div className="stat-row"><strong>3<small>:1</small></strong><span>Small groups, so your coach actually sees your waves. <PageLink href="/packages">Read more</PageLink></span></div>
+                <div className="stat-row"><strong>3<small>:1</small></strong><span>Small groups, so your coach actually sees your waves. <PageLink href="/packages">Read more<span className="sr-only"> about surf coaching packages</span></PageLink></span></div>
               </div>
             </div>
           </div>

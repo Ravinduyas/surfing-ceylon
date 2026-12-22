@@ -1,5 +1,6 @@
 import './globals.css';
 import Defs from '@/components/Defs';
+import WebMcpTools from '@/components/WebMcpTools';
 import { SITE_URL, BASE } from '@/lib/pages';
 
 export const metadata = {
@@ -23,6 +24,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="ard" href={BASE + '/.well-known/ard.json'} />
+        <link rel="ai-catalog" href={BASE + '/.well-known/ai-catalog.json'} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
@@ -33,6 +36,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <Defs />
+        <WebMcpTools />
         {children}
       </body>
     </html>

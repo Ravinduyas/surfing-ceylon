@@ -75,3 +75,4 @@ Disallow: /admin/
 Disallow: /api/
 
 Sitemap: https://surfingceylon.com/sitemap.xml
+Agentmap: /.well-known/ard.json

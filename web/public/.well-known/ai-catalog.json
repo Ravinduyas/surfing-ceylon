@@ -1,0 +1,99 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "displayName": "Surfing Ceylon",
+    "identifier": "did:web:surfingceylon.com",
+    "documentationUrl": "https://surfingceylon.com/llms.txt",
+    "logoUrl": "https://surfingceylon.com/favicon.svg"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:surfingceylon.com:camp-guide:skill",
+      "displayName": "Surfing Ceylon Camp & South Coast Breaks Guide",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://surfingceylon.com/llms-full.txt",
+      "description": "Complete factual reference for Surfing Ceylon surf camp in Weligama Bay, Sri Lanka: Nov–Apr surf season, 3:1 coaching, packages ($290–$1,050 USD), rooms, 6 south coast breaks, transport from Colombo, and FAQs.",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "capabilities": [
+        "camp-overview",
+        "surf-spots-guide",
+        "packages-pricing",
+        "travel-directions",
+        "faq"
+      ],
+      "tags": [
+        "surfing",
+        "surf-camp",
+        "sri-lanka",
+        "weligama",
+        "travel"
+      ],
+      "representativeQueries": [
+        "What surf camp packages and prices does Surfing Ceylon offer in Weligama, Sri Lanka?",
+        "Which surf spots near Weligama Bay are best for beginners and intermediate surfers?",
+        "When is the south coast surf season in Sri Lanka and what is included at Surfing Ceylon?",
+        "How do I travel from Colombo airport to Surfing Ceylon surf camp in Weligama?"
+      ]
+    },
+    {
+      "identifier": "urn:air:surfingceylon.com:booking-tools:mcp",
+      "displayName": "Surfing Ceylon WebMCP Booking & Availability Tools",
+      "type": "application/mcp-server-card+json",
+      "url": "https://surfingceylon.com/.well-known/mcp-server-card.json",
+      "description": "Browser-native WebMCP tools and public booking endpoints for checking Weligama surf camp room availability, calculating live stay quotes, browsing packages and surf breaks, and preparing booking or contact enquiries.",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "capabilities": [
+        "get_camp_overview",
+        "list_surf_packages",
+        "list_surf_spots",
+        "check_room_availability",
+        "calculate_stay_quote",
+        "send_camp_enquiry",
+        "configure_surf_booking"
+      ],
+      "tags": [
+        "webmcp",
+        "mcp",
+        "booking",
+        "availability",
+        "surf-camp",
+        "sri-lanka"
+      ],
+      "representativeQueries": [
+        "Check room availability at Surfing Ceylon in Weligama for January",
+        "Calculate the total price for 2 guests staying a week in a Private Double at Surfing Ceylon",
+        "Book a 7-night surf camp package in Sri Lanka with airport transfer",
+        "Send an enquiry to Surfing Ceylon about beginner surf lessons and dates"
+      ]
+    },
+    {
+      "identifier": "urn:air:surfingceylon.com:concierge:agent",
+      "displayName": "Surfing Ceylon Camp Concierge",
+      "type": "application/agent-card+json",
+      "url": "https://surfingceylon.com/.well-known/agent-card.json",
+      "description": "Agent card describing Surfing Ceylon's reservation endpoints, live room availability checks, instant USD stay quoting, and guest enquiry capabilities.",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "capabilities": [
+        "availability-lookup",
+        "instant-quote",
+        "reservation-request",
+        "surf-spot-matching"
+      ],
+      "tags": [
+        "agent",
+        "hospitality",
+        "booking",
+        "surfing",
+        "weligama"
+      ],
+      "representativeQueries": [
+        "Are beds free at Surfing Ceylon next month for solo travellers?",
+        "Compare Shared Room, Private Double, and Garden Cabana rates at Surfing Ceylon",
+        "Reserve the Stay Salty two-week surf package in Weligama"
+      ]
+    }
+  ]
+}

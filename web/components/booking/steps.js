@@ -3,30 +3,38 @@ import { useEffect, useState } from 'react';
 import { DAYS, MONTHS, addDays, api, freeIn, money, monthOf, nice, nightsOf, unitsNeeded } from '@/lib/booking';
 import { Choice, Head, Qty } from './parts';
 
+const PLAIN_FIELDSET = { border: 0, padding: 0, margin: 0, minInlineSize: 0 };
+
 /* ---------- 01 package ---------- */
 export function PackageStep({ cat, pkg, onPick, currency }) {
   const minExtra = cat.extras.reduce((m, e) => Math.min(m, e.price), Infinity);
   return (
     <>
       <Head title="Pick your package" script="How long are you staying?" />
-      <div className="choice-grid">
-        {cat.packages.map((p) => (
-          <Choice key={p.id} name="pkg" value={p.id} checked={pkg === p.id} onPick={onPick}>
-            <h3>{p.name}</h3>
-            <p className="stat-sub">{p.nights} nights{p.sessions ? ' · ' + p.sessions + ' sessions' : ''}</p>
-            <strong className="price">{money(p.price, currency)}</strong>
-            <p className="choice-per">per person, shared room</p>
-            <ul>{p.features.map((f, i) => <li key={i}>{f}</li>)}</ul>
+      <fieldset
+        style={PLAIN_FIELDSET}
+        toolparamtitle="Surf camp package"
+        toolparamdescription="Surf camp package ID to book: dip (3 nights), week (7 nights), salty (14 nights), or lessons (lessons only)"
+      >
+        <div className="choice-grid">
+          {cat.packages.map((p) => (
+            <Choice key={p.id} name="pkg" value={p.id} checked={pkg === p.id} onPick={onPick}>
+              <h3>{p.name}</h3>
+              <p className="stat-sub">{p.nights} nights{p.sessions ? ' · ' + p.sessions + ' sessions' : ''}</p>
+              <strong className="price">{money(p.price, currency)}</strong>
+              <p className="choice-per">per person, shared room</p>
+              <ul>{p.features.map((f, i) => <li key={i}>{f}</li>)}</ul>
+            </Choice>
+          ))}
+          <Choice name="pkg" value="lessons" checked={pkg === 'lessons'} onPick={onPick}>
+            <h3>Lessons only</h3>
+            <p className="stat-sub">Staying somewhere else</p>
+            <strong className="price">{money(minExtra, currency)}</strong>
+            <p className="choice-per">a lesson or board, per day</p>
+            <ul><li>Coached lessons, private coaching, board hire</li><li>Pick a day and add what you want</li></ul>
           </Choice>
-        ))}
-        <Choice name="pkg" value="lessons" checked={pkg === 'lessons'} onPick={onPick}>
-          <h3>Lessons only</h3>
-          <p className="stat-sub">Staying somewhere else</p>
-          <strong className="price">{money(minExtra, currency)}</strong>
-          <p className="choice-per">a lesson or board, per day</p>
-          <ul><li>Coached lessons, private coaching, board hire</li><li>Pick a day and add what you want</li></ul>
-        </Choice>
-      </div>
+        </div>
+      </fieldset>
     </>
   );
 }
@@ -151,25 +159,31 @@ export function RoomStep({ cat, pkg, arrival, departure, guests, room, onPick, a
     <>
       <Head title="Pick your bed" script="Where do you sleep?" />
       {!checked ? <p className="loading">Counting beds…</p> : (
-        <div className="choice-grid">
-          {cards.map(({ r, need, free, fits }) => {
-            const unitWord = r.sleeps === 1 ? (need === 1 ? 'bed' : 'beds') : (need === 1 ? 'room' : 'rooms');
-            return (
-              <Choice key={r.id} name="room" value={r.id} checked={room === r.id} disabled={!fits} onPick={onPick}>
-                <h3>{r.name}</h3>
-                <p className="stat-sub">{r.summary}</p>
-                <strong className="price room-price">{r.supplement > 0 ? '+' + money(r.supplement * need * pkg.nights, currency) : 'Included'}</strong>
-                <p className="choice-per">
-                  {r.supplement > 0 ? money(r.supplement, currency) + ' a night per ' + (r.sleeps === 1 ? 'bed' : 'room') + ' · ' : ''}
-                  {need} {unitWord} for {guests}
-                </p>
-                <p className={'left ' + (fits ? '' : 'none')}>
-                  {fits ? (free <= 3 ? 'Only ' + free + ' left' : 'Free for your dates') : 'Full for your dates'}
-                </p>
-              </Choice>
-            );
-          })}
-        </div>
+        <fieldset
+          style={PLAIN_FIELDSET}
+          toolparamtitle="Accommodation room type"
+          toolparamdescription="Room type ID for your stay: shared (Shared Room), double (Private Double), or cabana (Garden Cabana)"
+        >
+          <div className="choice-grid">
+            {cards.map(({ r, need, free, fits }) => {
+              const unitWord = r.sleeps === 1 ? (need === 1 ? 'bed' : 'beds') : (need === 1 ? 'room' : 'rooms');
+              return (
+                <Choice key={r.id} name="room" value={r.id} checked={room === r.id} disabled={!fits} onPick={onPick}>
+                  <h3>{r.name}</h3>
+                  <p className="stat-sub">{r.summary}</p>
+                  <strong className="price room-price">{r.supplement > 0 ? '+' + money(r.supplement * need * pkg.nights, currency) : 'Included'}</strong>
+                  <p className="choice-per">
+                    {r.supplement > 0 ? money(r.supplement, currency) + ' a night per ' + (r.sleeps === 1 ? 'bed' : 'room') + ' · ' : ''}
+                    {need} {unitWord} for {guests}
+                  </p>
+                  <p className={'left ' + (fits ? '' : 'none')}>
+                    {fits ? (free <= 3 ? 'Only ' + free + ' left' : 'Free for your dates') : 'Full for your dates'}
+                  </p>
+                </Choice>
+              );
+            })}
+          </div>
+        </fieldset>
       )}
     </>
   );
@@ -201,25 +215,25 @@ export function DetailsStep({ levels, guest, onChange }) {
       <Head title="Your details" script="Nearly there" />
       <div className="enquiry details">
         <div className="two">
-          <label>First name<input {...field('firstName')} autoComplete="given-name" required maxLength={80} /></label>
-          <label>Last name<input {...field('lastName')} autoComplete="family-name" required maxLength={80} /></label>
+          <label>First name<input {...field('firstName')} autoComplete="given-name" required maxLength={80} toolparamtitle="First name" toolparamdescription="Guest's given / first name" /></label>
+          <label>Last name<input {...field('lastName')} autoComplete="family-name" required maxLength={80} toolparamtitle="Last name" toolparamdescription="Guest's family / last name" /></label>
         </div>
         <div className="two">
-          <label>Email<input {...field('email')} type="email" autoComplete="email" required maxLength={160} /></label>
-          <label>WhatsApp or phone<input {...field('phone')} type="tel" autoComplete="tel" maxLength={40} /></label>
+          <label>Email<input {...field('email')} type="email" autoComplete="email" required maxLength={160} toolparamtitle="Email address" toolparamdescription="Email address for booking confirmation and payment details" /></label>
+          <label>WhatsApp or phone<input {...field('phone')} type="tel" autoComplete="tel" maxLength={40} toolparamtitle="WhatsApp or phone" toolparamdescription="Optional WhatsApp or phone number with country code" /></label>
         </div>
         <div className="two">
-          <label>Country<input {...field('country')} autoComplete="country-name" maxLength={60} /></label>
+          <label>Country<input {...field('country')} autoComplete="country-name" maxLength={60} toolparamtitle="Country" toolparamdescription="Guest's country of residence" /></label>
           <label>How much have you surfed?
-            <select {...field('level')}>
+            <select {...field('level')} toolparamtitle="Surf experience level" toolparamdescription="Guest's current surfing experience level">
               <option value="">Choose one</option>
               {levels.map((l) => <option key={l}>{l}</option>)}
             </select>
           </label>
         </div>
-        <label>Anything we should know<textarea {...field('notes')} rows={4} maxLength={2000} placeholder="Flight times, food allergies, who you are travelling with" /></label>
+        <label>Anything we should know<textarea {...field('notes')} rows={4} maxLength={2000} placeholder="Flight times, food allergies, who you are travelling with" toolparamtitle="Booking notes" toolparamdescription="Optional flight times, dietary requirements, allergies, or travel companion notes" /></label>
         {/* honeypot: people never see it, form-filling bots do */}
-        <label className="hp" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" defaultValue="" /></label>
+        <label className="hp" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" defaultValue="" toolparamtitle="Leave empty" toolparamdescription="Anti-spam honeypot field — must be left empty" /></label>
         <p className="stat-sub">We only use these details for your booking.</p>
       </div>
     </>

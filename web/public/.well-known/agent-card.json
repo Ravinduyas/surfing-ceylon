@@ -1,0 +1,50 @@
+{
+  "name": "Surfing Ceylon Camp Concierge",
+  "description": "Discovery and booking capability profile for Surfing Ceylon surf camp on Beach Road, Weligama, Southern Province, Sri Lanka.",
+  "url": "https://surfingceylon.com/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Surfing Ceylon",
+    "url": "https://surfingceylon.com/"
+  },
+  "documentationUrl": "https://surfingceylon.com/llms-full.txt",
+  "capabilities": {
+    "webmcp": true,
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/markdown"],
+  "skills": [
+    {
+      "id": "surf-packages-and-quotes",
+      "name": "Surf Camp Packages & Live Price Quotes",
+      "description": "Compare 3-night ($290), 7-night ($590), and 14-night ($1,050) packages, rooms, and extras, and calculate exact stay totals via /api/quote.",
+      "tags": ["packages", "pricing", "quote", "booking"],
+      "examples": [
+        "How much is The Full Week for 2 surfers in a Private Double with airport transfer?",
+        "What is included in every Surfing Ceylon package?"
+      ]
+    },
+    {
+      "id": "room-availability",
+      "name": "Live Room & Bed Availability",
+      "description": "Check open dates and available Shared Room beds, Private Doubles, and Garden Cabana nights during the Nov–Apr season via /api/availability.",
+      "tags": ["availability", "rooms", "calendar", "weligama"],
+      "examples": [
+        "Is the Garden Cabana available from 10 to 17 January?",
+        "Which dates have free shared beds in February?"
+      ]
+    },
+    {
+      "id": "south-coast-surf-breaks",
+      "name": "South Coast Sri Lanka Surf Spot Guide",
+      "description": "Match beginner, improver, intermediate, and advanced surfers with 6 breaks within an hour of Weligama (Weligama Bay, Lazy Left, Coconuts, Kabalana, Mirissa, Hiriketiya).",
+      "tags": ["surf-spots", "weligama", "midigama", "mirissa", "hiriketiya"],
+      "examples": [
+        "Which breaks near camp suit complete beginners vs intermediate surfers?",
+        "When is the south coast vs east coast surf season in Sri Lanka?"
+      ]
+    }
+  ]
+}

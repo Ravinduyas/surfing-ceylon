@@ -220,7 +220,14 @@ export default function BookingEngine() {
       </ol>
 
       <div className="engine-grid">
-        <form className="engine-main" ref={form} noValidate onSubmit={submit}>
+        <form
+          className="engine-main"
+          ref={form}
+          noValidate
+          toolname="configure_surf_booking"
+          tooldescription="Configure and submit a surf camp booking request at Surfing Ceylon in Weligama, Sri Lanka across package, dates, room type, optional extras, and guest contact details."
+          onSubmit={submit}
+        >
           <div key={ready ? key : 'wait'} className="step-in">{body}</div>
           <p className="engine-error" role="alert" hidden={!error}>{error}</p>
           {ready && (

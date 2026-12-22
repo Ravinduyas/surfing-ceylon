@@ -31,6 +31,31 @@ const nextConfig = PAGES
           { source: '/index.html', destination: '/', permanent: true },
           ...['camp', 'spots', 'packages', 'contact', 'book'].map((n) => ({ source: `/${n}.html`, destination: `/${n}`, permanent: true }))
         ];
+      },
+      async headers() {
+        return [
+          {
+            source: '/.well-known/:file(ard\\.json|ai-catalog\\.json)',
+            headers: [
+              { key: 'Content-Type', value: 'application/ai-catalog+json; charset=utf-8' },
+              { key: 'Access-Control-Allow-Origin', value: '*' }
+            ]
+          },
+          {
+            source: '/.well-known/mcp-server-card.json',
+            headers: [
+              { key: 'Content-Type', value: 'application/mcp-server-card+json; charset=utf-8' },
+              { key: 'Access-Control-Allow-Origin', value: '*' }
+            ]
+          },
+          {
+            source: '/.well-known/agent-card.json',
+            headers: [
+              { key: 'Content-Type', value: 'application/agent-card+json; charset=utf-8' },
+              { key: 'Access-Control-Allow-Origin', value: '*' }
+            ]
+          }
+        ];
       }
     };
 
